@@ -21,5 +21,5 @@ My research focuses on structure-driven mathematical methods for data analysis. 
 
 During the summers of 2024 and 2025, I was a research intern at [IBM Research](https://research.ibm.com/), working with Shashanka Ubaru and Lior Horesh. Previously, I completed an M.S. in Mathematics at Universidad Nacional de Colombia and a B.S. in Physics at Universidad de los Andes, Colombia. 
  
-I expect to graduate in Spring 2027, and I am currently on the job market for postdoctoral positions. Here is my [CV](https://paulinahoyos.github.io/files/Paulina_Hoyos_Curriculum_Vitae).
+I expect to graduate in Spring 2027, and I am currently on the job market for postdoctoral positions. Here is my [CV](https://paulinahoyos.github.io/files/CV_Paulina_Hoyos).
 
